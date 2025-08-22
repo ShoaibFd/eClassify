@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815758743446",
+    "project_id": "e-classify-project",
+    "storage_bucket": "e-classify-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815758743446:android:60fceeb43732e7c5b42fb7",
+        "android_client_info": {
+          "package_name": "com.eclassify.wrteam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeCdwohjk0jegSZs25_UrREv5GDwwHTUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
